@@ -1,0 +1,203 @@
+# AI Intelligence Sources Configuration
+# Top 30 AI Twitter/X accounts to monitor
+
+sources:
+  twitter:
+    # Critical Priority - Industry Leaders & Top Researchers
+    - handle: sama
+      name: Sam Altman
+      description: CEO of OpenAI
+      priority: critical
+      categories: [industry, openai, leadership]
+      
+    - handle: ylecun
+      name: Yann LeCun
+      description: Chief AI Scientist at Meta, Turing Award winner
+      priority: critical
+      categories: [research, meta, deep-learning]
+      
+    - handle: jeremyphoward
+      name: Jeremy Howard
+      description: Fast.ai founder, deep learning educator
+      priority: critical
+      categories: [education, fastai, practical-ai]
+      
+    - handle: karpathy
+      name: Andrej Karpathy
+      description: Former Tesla AI Director, OpenAI researcher
+      priority: critical
+      categories: [research, tesla, computer-vision]
+      
+    # High Priority - Influential Researchers & Industry Figures
+    - handle: goodfellow_ian
+      name: Ian Goodfellow
+      description: GAN inventor, Apple ML researcher
+      priority: high
+      categories: [research, gan, apple]
+      
+    - handle: hardmaru
+      name: David Ha
+      description: Google Brain researcher, generative models
+      priority: high
+      categories: [research, google, generative]
+      
+    - handle: bindureddy
+      name: Bindu Reddy
+      description: CEO of Abacus.AI
+      priority: high
+      categories: [industry, startup, ml-platform]
+      
+    - handle: emollick
+      name: Ethan Mollick
+      description: Wharton professor, AI in education
+      priority: high
+      categories: [education, wharton, business]
+      
+    - handle: DrJimFan
+      name: Jim Fan
+      description: NVIDIA AI researcher
+      priority: high
+      categories: [research, nvidia, embodied-ai]
+      
+    - handle: fchollet
+      name: François Chollet
+      description: Keras creator, Google researcher
+      priority: high
+      categories: [research, google, keras]
+      
+    - handle: clementdelangue
+      name: Clément Delangue
+      description: CEO of Hugging Face
+      priority: high
+      categories: [industry, huggingface, open-source]
+      
+    - handle: gdb
+      name: Greg Brockman
+      description: President of OpenAI
+      priority: high
+      categories: [industry, openai, leadership]
+      
+    - handle: ilyasut
+      name: Ilya Sutskever
+      description: Co-founder of OpenAI
+      priority: high
+      categories: [research, openai, deep-learning]
+      
+    - handle: demishassabis
+      name: Demis Hassabis
+      description: CEO of DeepMind
+      priority: high
+      categories: [research, deepmind, google]
+      
+    # Medium Priority - Thought Leaders & Domain Experts
+    - handle: peterdiamandis
+      name: Peter Diamandis
+      description: Futurist, founder of Singularity University
+      priority: medium
+      categories: [future, singularity, exponential-tech]
+      
+    - handle: naval
+      name: Naval Ravikant
+      description: AngelList co-founder, tech philosopher
+      priority: medium
+      categories: [philosophy, startup, investing]
+      
+    - handle: paulg
+      name: Paul Graham
+      description: Y Combinator co-founder
+      priority: medium
+      categories: [startup, yc, tech]
+      
+    - handle: elonmusk
+      name: Elon Musk
+      description: CEO of Tesla, xAI
+      priority: medium
+      categories: [industry, tesla, xai]
+      
+    - handle: satyanadella
+      name: Satya Nadella
+      description: CEO of Microsoft
+      priority: medium
+      categories: [industry, microsoft, cloud]
+      
+    - handle: sundarpichai
+      name: Sundar Pichai
+      description: CEO of Google
+      priority: medium
+      categories: [industry, google, tech]
+      
+    - handle: timnitgebru
+      name: Timnit Gebru
+      description: AI ethics researcher, DAIR Institute
+      priority: medium
+      categories: [ethics, research, policy]
+      
+    - handle: mmitchell_ai
+      name: Margaret Mitchell
+      description: AI ethics researcher, Hugging Face
+      priority: medium
+      categories: [ethics, research, huggingface]
+      
+    - handle: jackclarkSF
+      name: Jack Clark
+      description: Policy Director at Anthropic
+      priority: medium
+      categories: [policy, anthropic, safety]
+      
+    - handle: mer__edith
+      name: Meredith Whittaker
+      description: President of Signal, AI accountability
+      priority: medium
+      categories: [policy, signal, privacy]
+      
+    - handle: kai_fu_lee
+      name: Kai-Fu Lee
+      description: CEO of Sinovation Ventures, AI expert
+      priority: medium
+      categories: [industry, china, vc]
+      
+    - handle: andrewyng
+      name: Andrew Ng
+      description: Coursera co-founder, deeplearning.ai
+      priority: medium
+      categories: [education, coursera, ml]
+      
+    - handle: felix_reda
+      name: Felix Reda
+      description: Copyright reform advocate, former MEP
+      priority: medium
+      categories: [policy, copyright, eu]
+      
+    - handle: mjelswa
+      name: Marietje Schaake
+      description: International policy director, Stanford
+      priority: medium
+      categories: [policy, eu, digital-rights]
+      
+    - handle: reasoning_trainer
+      name: Reasoning Trainer
+      description: AI reasoning and chain-of-thought research
+      priority: medium
+      categories: [research, reasoning, llm]
+      
+    - handle: AiThalder
+      name: AI Thalder
+      description: AI news aggregator and commentator
+      priority: medium
+      categories: [news, aggregator, commentary]
+
+settings:
+  max_tweets_per_account: 10
+  categories:
+    - research
+    - industry
+    - education
+    - ethics
+    - policy
+    - startup
+  report_retention_days: 90
+  
+obsidian:
+  vault_path: "~/Library/Mobile Documents/iCloud~md~obsidian/Documents/My Great Ideas"
+  daily_folder: "Daily"
+  weekly_folder: "Weekly"

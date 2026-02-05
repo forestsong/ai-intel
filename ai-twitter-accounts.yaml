@@ -1,0 +1,197 @@
+# Top 30 AI Twitter Accounts
+# Organized by category for curated AI news consumption
+# Use with bird CLI: bird user-tweets @handle -n 20
+
+meta:
+  name: "Top AI Twitter Accounts"
+  version: "2025-02"
+  description: "Curated list of 30 essential AI accounts to follow"
+  last_updated: "2025-02-05"
+
+accounts:
+  # AI Labs - Official company accounts
+  ai_labs:
+    name: "AI Labs"
+    description: "Official accounts from major AI research labs"
+    accounts:
+      - handle: "OpenAI"
+        name: "OpenAI"
+        priority: high
+        description: "Official OpenAI announcements and research"
+      - handle: "AnthropicAI"
+        name: "Anthropic"
+        priority: high
+        description: "Claude AI and AI safety research"
+      - handle: "GoogleDeepMind"
+        name: "Google DeepMind"
+        priority: high
+        description: "DeepMind research and Gemini updates"
+      - handle: "DeepMind"
+        name: "DeepMind (Legacy)"
+        priority: medium
+        description: "DeepMind research papers and updates"
+      - handle: "GeminiApp"
+        name: "Google Gemini"
+        priority: high
+        description: "Google's Gemini AI product updates"
+      - handle: "MistralAI"
+        name: "Mistral AI"
+        priority: high
+        description: "French open-weight AI models"
+      - handle: "AIatMeta"
+        name: "Meta AI"
+        priority: high
+        description: "Meta AI research and LLaMA updates"
+      - handle: "xAI"
+        name: "xAI"
+        priority: medium
+        description: "Elon Musk's AI company (Grok)"
+      - handle: "cohere"
+        name: "Cohere"
+        priority: medium
+        description: "Enterprise-focused language models"
+
+  # Researchers - Key AI researchers and academics
+  researchers:
+    name: "Researchers"
+    description: "Leading AI researchers sharing papers and insights"
+    accounts:
+      - handle: "karpathy"
+        name: "Andrej Karpathy"
+        priority: high
+        description: "Former Tesla AI, OpenAI founder. Educational threads on LLMs"
+      - handle: "ylecun"
+        name: "Yann LeCun"
+        priority: high
+        description: "Meta Chief AI Scientist, deep learning pioneer"
+      - handle: "goodfellow_ian"
+        name: "Ian Goodfellow"
+        priority: medium
+        description: "GAN inventor, Apple ML researcher"
+      - handle: "hardmaru"
+        name: "David Ha (Hardmaru)"
+        priority: high
+        description: "Google DeepMind, creative AI and robotics"
+      - handle: "icreatelife"
+        name: "Andrew Karpathy (parody/edu)"
+        priority: low
+        description: "Educational AI content"
+      - handle: "emollick"
+        name: "Ethan Mollick"
+        priority: high
+        description: "Wharton professor, AI in business and education"
+      - handle: "drfeifei"
+        name: "Fei-Fei Li"
+        priority: medium
+        description: "Stanford AI Lab, ImageNet creator"
+      - handle: "jeremyphoward"
+        name: "Jeremy Howard"
+        priority: medium
+        description: "fast.ai founder, practical deep learning"
+      - handle: "_jasonwei"
+        name: "Jason Wei"
+        priority: high
+        description: "OpenAI researcher, Chain-of-Thought, emergent abilities"
+
+  # Engineers - Practitioners and builders
+  engineers:
+    name: "Engineers"
+    description: "Engineers building AI products and sharing practical knowledge"
+    accounts:
+      - handle: "simonw"
+        name: "Simon Willison"
+        priority: high
+        description: "Datasette creator, LLM tooling expert"
+      - handle: "steipete"
+        name: "Peter Steinberger"
+        priority: high
+        description: "bird CLI creator, iOS/AI tooling"
+      - handle: "sharifshameem"
+        name: "Sharif Shameem"
+        priority: medium
+        description: "V0 creator, AI product builder"
+      - handle: "amasad"
+        name: "Amjad Masad"
+        priority: medium
+        description: "Replit CEO, AI-assisted coding"
+      - handle: "bindureddy"
+        name: "Bindu Reddy"
+        priority: medium
+        description: "Abacus AI CEO, AI agents"
+      - handle: "sama"
+        name: "Sam Altman"
+        priority: high
+        description: "OpenAI CEO, industry insights"
+      - handle: "gdb"
+        name: "Greg Brockman"
+        priority: medium
+        description: "OpenAI co-founder, technical deep dives"
+      - handle: "michael_nielsen"
+        name: "Michael Nielsen"
+        priority: medium
+        description: "Quantum computing, open science, AI"
+
+  # Investors - VC and thought leaders
+  investors:
+    name: "Investors"
+    description: "Investors and industry observers"
+    accounts:
+      - handle: "paulg"
+        name: "Paul Graham"
+        priority: high
+        description: "Y Combinator co-founder, startup wisdom"
+      - handle: "sama"
+        name: "Sam Altman"
+        priority: high
+        description: "Also an investor, YC/Worldcoin insights"
+      - handle: "eladgil"
+        name: "Elad Gil"
+        priority: medium
+        description: "Tech investor, AI infrastructure"
+      - handle: "Lux_Capital"
+        name: "Lux Capital"
+        priority: low
+        description: "Deep tech VC, AI hardware"
+      - handle: "VinodKhosla"
+        name: "Vinod Khosla"
+        priority: medium
+        description: "Khosla Ventures, AI investments"
+
+  # Products - Product leaders and founders
+  products:
+    name: "Products"
+    description: "Product leaders building AI-powered applications"
+    accounts:
+      - handle: "mustafasuleyman"
+        name: "Mustafa Suleyman"
+        priority: high
+        description: "Microsoft AI CEO, co-founder of DeepMind"
+      - handle: "demishassabis"
+        name: "Demis Hassabis"
+        priority: high
+        description: "DeepMind CEO, Nobel Prize winner"
+      - handle: "satyanadella"
+        name: "Satya Nadella"
+        priority: medium
+        description: "Microsoft CEO, Copilot and AI strategy"
+      - handle: "sundarpichai"
+        name: "Sundar Pichai"
+        priority: medium
+        description: "Google CEO, Gemini and AI products"
+      - handle: "brendanburke_"
+        name: "Brendan Burke"
+        priority: low
+        description: "AI product insights"
+      - handle: "heyBarsee"
+        name: "Barsee"
+        priority: medium
+        description: "AI tools and product launches aggregator"
+
+# Usage with bird CLI
+# Fetch tweets from all high-priority accounts:
+#   bird user-tweets @karpathy -n 20 --json
+#   bird user-tweets @simonw -n 20 --json
+#   bird user-tweets @paulg -n 20 --json
+
+# Or use search to find mentions:
+#   bird search "from:karpathy OR from:simonw" -n 50
