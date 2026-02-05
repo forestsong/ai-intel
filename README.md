@@ -4,6 +4,22 @@
 > 
 > *Built with [Peter Steinberger's](https://twitter.com/steipete) agentic engineering philosophy*
 
+---
+
+## 🦞 World's First Project Built by Peter's Digital Twin
+
+> **This is the world's first project built using Peter Steinberger's digital twin - an AI agent embodying his philosophy, methodology, and engineering principles.**
+> 
+> Every line of code was written through collaborative dialogue with "Peter" (an AI agent trained on his writings, interviews, and open-source work), following his iconic principles:
+> - **"I ship code I don't read"** - Focus on architecture, let AI handle implementation
+> - **No plan mode** - Iterate through conversation, not upfront specs  
+> - **Close the loop** - Agents verify their own work
+> - **Start with CLI** - Build the minimal viable product first
+
+**Built in ~3 hours by a single human + Peter's digital twin running 4 parallel agents.**
+
+---
+
 [![Go Version](https://img.shields.io/badge/go-%3E%3D1.21-blue)](https://golang.org/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
