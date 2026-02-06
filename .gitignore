@@ -1,0 +1,58 @@
+# AI Intel - Git Ignore
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# API keys and credentials
+*api-key*
+*apikey*
+*secret*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Build artifacts
+ai-intel
+dist/
+build/
+*.exe
+
+# Test outputs
+*.test
+*.out
+coverage/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Obsidian vault (if synced)
+.obsidian/
+
+# Project specific
+memory/
+noteclaw/
+screenshots/
+.ai-intel/
